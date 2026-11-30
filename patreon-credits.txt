@@ -2510,6 +2510,7 @@ Abaddon Matriel
 bd_
 #TIER=3
 ×͜×Drago×͜×
+~Vees_Pup~
 Huckleberry_Vix
 Alatreonslayer
 JinizelRyuga
