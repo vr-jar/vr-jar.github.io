@@ -2492,6 +2492,7 @@ bd_
 #TIER=3
 ×͜×Drago×͜×
 Huckleberry_Vix
+Pink_Max
 Alatreonslayer
 JinizelRyuga
 ~DeathRose~
