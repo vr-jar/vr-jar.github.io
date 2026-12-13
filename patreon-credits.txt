@@ -2478,7 +2478,7 @@ bd_
 #TIER=3
 ×͜×Drago×͜×
 Huckleberry_Vix
-SneakyLocality3
+SneakyLocality3 
 Alatreonslayer
 JinizelRyuga
 ~DeathRose~
