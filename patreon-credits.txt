@@ -2476,6 +2476,7 @@ bd_
 #TIER=3
 ×͜×Drago×͜×
 Huckleberry_Vix
+Toosted
 Alatreonslayer
 JinizelRyuga
 ~DeathRose~
